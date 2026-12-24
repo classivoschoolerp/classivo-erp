@@ -2,6 +2,11 @@
 
 All notable changes to Classivo ERP are listed here.
 
+## v1.3.0 - 2026-12-24
+
+- Books, issue/return, reservations and fines
+- Package: `classivo/library`
+
 ## v1.2.0 - 2026-11-27
 
 - Fee structures, counter collection, receipts, concessions, refunds, reminders

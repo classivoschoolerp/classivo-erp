@@ -23,6 +23,7 @@
         "classivo/grading": "*",
         "classivo/timetable": "*",
         "classivo/hr": "*",
+        "classivo/library": "*",
         "classivo/pdf": "*",
         "classivo/fees": "*",
         "classivo/demo-guard": "*"
@@ -156,6 +157,13 @@
         {
             "type": "path",
             "url": "../packages/hr",
+            "options": {
+                "symlink": true
+            }
+        },
+        {
+            "type": "path",
+            "url": "../packages/library",
             "options": {
                 "symlink": true
             }

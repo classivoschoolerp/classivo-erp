@@ -24,5 +24,8 @@ What Classivo ERP can do, grouped the way a school runs. Each line links to the 
 ## Staff
 - Staff, departments, attendance, leave, salary structures, payroll with an India preset: [hr](/packages/hr)
 
+## Library
+- Books, members, issue and return, reservations, fine rules, eBooks: [library](/packages/library)
+
 ## Not in this repository
 Mobile apps, push notifications and the multi-school hosted layer. See the [overview](/).

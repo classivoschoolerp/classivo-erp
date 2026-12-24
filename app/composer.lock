@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "39b6d77cff8887082ee706debd59441a",
+    "content-hash": "d5cc321268df79662822f68005a968d5",
     "packages": [
         {
             "name": "anourvalar/eloquent-serialize",
@@ -998,6 +998,81 @@
                 "hr",
                 "laravel",
                 "payroll",
+                "school"
+            ],
+            "transport-options": {
+                "symlink": true,
+                "relative": true
+            }
+        },
+        {
+            "name": "classivo/library",
+            "version": "dev-main",
+            "dist": {
+                "type": "path",
+                "url": "../packages/library",
+                "reference": "db023186fdbacbf06536f8241b82ad185dfa487b"
+            },
+            "require": {
+                "classivo/core": "*",
+                "filament/filament": "^4.0",
+                "illuminate/database": "^12.0",
+                "illuminate/support": "^12.0",
+                "php": "^8.2"
+            },
+            "require-dev": {
+                "classivo/hr": "*@dev",
+                "classivo/students": "*@dev",
+                "orchestra/testbench": "^10.0",
+                "phpunit/phpunit": "^11.0",
+                "spatie/laravel-medialibrary": "^11.23",
+                "spatie/laravel-permission": "^6.0"
+            },
+            "suggest": {
+                "chillerlan/php-qrcode": "Renders the QR code on the book and member detail views.",
+                "classivo/hr": "Provides the Staff model library members can point at.",
+                "classivo/students": "Provides the Student model library members can point at.",
+                "spatie/laravel-permission": "Grant the library.* permissions to roles (see LibraryPermissionSeeder)."
+            },
+            "type": "library",
+            "extra": {
+                "laravel": {
+                    "providers": [
+                        "Classivo\\Library\\LibraryServiceProvider"
+                    ]
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Classivo\\Library\\": "src/",
+                    "Classivo\\Library\\Database\\Seeders\\": "database/seeders/"
+                }
+            },
+            "autoload-dev": {
+                "psr-4": {
+                    "Classivo\\Library\\Tests\\": "tests/"
+                }
+            },
+            "scripts": {
+                "test": [
+                    "phpunit"
+                ]
+            },
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Classivo Team",
+                    "email": "info@classivoerp.com"
+                }
+            ],
+            "description": "Classivo ERP library module: books, categories, members, issue/return, reservations, fine rules and eBooks.",
+            "keywords": [
+                "erp",
+                "filament",
+                "laravel",
+                "library",
                 "school"
             ],
             "transport-options": {

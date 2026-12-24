@@ -1,0 +1,93 @@
+{
+    "name": "classivo/library",
+    "description": "Classivo ERP library module: books, categories, members, issue/return, reservations, fine rules and eBooks.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "laravel",
+        "filament",
+        "school",
+        "erp",
+        "library"
+    ],
+    "authors": [
+        {
+            "name": "Classivo Team",
+            "email": "info@classivoerp.com"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "classivo/core": "*",
+        "illuminate/support": "^12.0",
+        "illuminate/database": "^12.0",
+        "filament/filament": "^4.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^10.0",
+        "spatie/laravel-permission": "^6.0",
+        "spatie/laravel-medialibrary": "^11.23",
+        "phpunit/phpunit": "^11.0",
+        "classivo/students": "*@dev",
+        "classivo/hr": "*@dev"
+    },
+    "suggest": {
+        "spatie/laravel-permission": "Grant the library.* permissions to roles (see LibraryPermissionSeeder).",
+        "chillerlan/php-qrcode": "Renders the QR code on the book and member detail views.",
+        "classivo/students": "Provides the Student model library members can point at.",
+        "classivo/hr": "Provides the Staff model library members can point at."
+    },
+    "autoload": {
+        "psr-4": {
+            "Classivo\\Library\\": "src/",
+            "Classivo\\Library\\Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Classivo\\Library\\Tests\\": "tests/"
+        }
+    },
+    "repositories": [
+        {
+            "type": "path",
+            "url": "../core",
+            "options": {
+                "symlink": true
+            }
+        },
+        {
+            "type": "path",
+            "url": "../students",
+            "options": {
+                "symlink": true
+            }
+        },
+        {
+            "type": "path",
+            "url": "../hr",
+            "options": {
+                "symlink": true
+            }
+        },
+        {
+            "type": "path",
+            "url": "../pdf",
+            "options": {
+                "symlink": true
+            }
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Classivo\\Library\\LibraryServiceProvider"
+            ]
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
