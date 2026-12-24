@@ -29,6 +29,12 @@ Use your real name and an email you can be reached at. Pull requests with unsign
    cd packages/<name> && composer install && vendor/bin/phpunit
    cd app && composer install && php artisan test
    ```
+   If `composer install` inside a package stops with "openspout/openspout ... affected by security advisories",
+   that is advisory PKSA-fzw3-cjhk-3239 for the openspout ODS/XLSX readers, which Filament and Classivo never
+   use (Filament only writes XLSX exports); openspout has not released a fix yet. Allow that one advisory until it does:
+   ```bash
+   composer config -g --json policy.advisories.ignore-id '{"PKSA-fzw3-cjhk-3239": "openspout reader DoS; only the XLSX writer is used"}'
+   ```
 4. Follow the existing code style (`vendor/bin/pint` in `app/`).
 5. Add English **and** Hindi strings for any new UI text (`lang/en`, `lang/hi`). If you cannot write Hindi, add the English text in both files and say so in the pull request.
 6. Open a pull request describing what changed and why.
