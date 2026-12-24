@@ -35,6 +35,13 @@ jobs:
         id: present
         run: |
           if [ -f packages/${{ matrix.package }}/composer.json ]; then echo "ok=true" >> "$GITHUB_OUTPUT"; else echo "ok=false" >> "$GITHUB_OUTPUT"; fi
+      - name: Allow the open openspout advisory
+        if: steps.present.outputs.ok == 'true'
+        # Composer 2.11 refuses to resolve filament/actions while openspout/openspout carries an advisory with
+        # no fixed release (PKSA-fzw3-cjhk-3239: ODS/XLSX readers can exhaust memory on a crafted file). Filament
+        # only uses the openspout XLSX writer and nothing in this repo calls the readers, so the advisory does not
+        # apply here. Remove this step once a fixed openspout release exists.
+        run: composer config -g --json policy.advisories.ignore-id '{"PKSA-fzw3-cjhk-3239": "openspout ODS/XLSX reader DoS; only the XLSX writer is used here; no fixed release yet"}'
       - name: Install
         if: steps.present.outputs.ok == 'true'
         working-directory: packages/${{ matrix.package }}
