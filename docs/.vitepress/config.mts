@@ -10,6 +10,7 @@ const pkgs = [
   'report-cards',
   'students',
   'timetable',
+  'transport',
 ]
 
 export default defineConfig({

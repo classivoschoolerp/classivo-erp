@@ -24,6 +24,9 @@ What Classivo ERP can do, grouped the way a school runs. Each line links to the 
 ## Staff
 - Staff, departments, attendance, leave, salary structures, payroll with an India preset: [hr](/packages/hr)
 
+## Transport
+- Routes, stoppages, vehicles, drivers, student assignment: [transport](/packages/transport)
+
 ## Library
 - Books, members, issue and return, reservations, fine rules, eBooks: [library](/packages/library)
 

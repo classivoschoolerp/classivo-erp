@@ -1,0 +1,78 @@
+{
+    "name": "classivo/transport",
+    "description": "Classivo ERP transport: routes, stoppages, vehicles, drivers and student transport assignment, with a fare contract and events for the fees package.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "laravel",
+        "filament",
+        "school",
+        "erp",
+        "transport"
+    ],
+    "authors": [
+        {
+            "name": "Classivo Team",
+            "email": "info@classivoerp.com"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "classivo/core": "*@dev",
+        "illuminate/support": "^12.0",
+        "illuminate/database": "^12.0",
+        "filament/filament": "^4.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^10.0",
+        "spatie/laravel-permission": "^6.0",
+        "phpunit/phpunit": "^11.5",
+        "classivo/students": "*@dev"
+    },
+    "suggest": {
+        "spatie/laravel-permission": "Grants the transport.* permissions to roles (see TransportPermissionSeeder).",
+        "classivo/students": "Provides Classivo\\Students\\Models\\Student, required for assigning transport to students."
+    },
+    "repositories": [
+        {
+            "type": "path",
+            "url": "../core",
+            "options": {
+                "symlink": true
+            }
+        },
+        {
+            "type": "path",
+            "url": "../students",
+            "options": {
+                "symlink": true
+            }
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "Classivo\\Transport\\": "src/",
+            "Classivo\\Transport\\Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Classivo\\Transport\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Classivo\\Transport\\TransportServiceProvider"
+            ]
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}

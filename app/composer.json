@@ -21,6 +21,7 @@
         "classivo/exams": "*",
         "classivo/report-cards": "*",
         "classivo/grading": "*",
+        "classivo/transport": "*",
         "classivo/timetable": "*",
         "classivo/hr": "*",
         "classivo/library": "*",
@@ -143,6 +144,13 @@
         {
             "type": "path",
             "url": "../packages/grading",
+            "options": {
+                "symlink": true
+            }
+        },
+        {
+            "type": "path",
+            "url": "../packages/transport",
             "options": {
                 "symlink": true
             }

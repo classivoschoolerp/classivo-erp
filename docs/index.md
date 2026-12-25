@@ -14,6 +14,7 @@ Classivo ERP is a school management kit built with Laravel and Filament. It is s
 | [grading](/packages/grading) | Grading schemes (CBSE-style preset) |
 | [fees](/packages/fees) | Fee structure and payments (no online gateway) |
 | [library](/packages/library) | Books and issue/return |
+| [transport](/packages/transport) | Routes, vehicles and stops |
 | [hr](/packages/hr) | Staff records |
 
 Defaults are country-neutral. An India preset (CBSE grading, Hindi and English, INR, April to March year) is on by default and can be switched off.

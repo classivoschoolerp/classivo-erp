@@ -2,6 +2,11 @@
 
 All notable changes to Classivo ERP are listed here.
 
+## v1.4.0 - 2026-12-25
+
+- Routes, vehicles, stops, student transport and live bus tracking
+- Package: `classivo/transport`
+
 ## v1.3.0 - 2026-12-24
 
 - Books, issue/return, reservations and fines

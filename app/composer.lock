@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "d5cc321268df79662822f68005a968d5",
+    "content-hash": "65df1af0319536a4f5a1e45abdab40b0",
     "packages": [
         {
             "name": "anourvalar/eloquent-serialize",
@@ -1350,6 +1350,77 @@
                 "scheduling",
                 "school",
                 "timetable"
+            ],
+            "transport-options": {
+                "symlink": true,
+                "relative": true
+            }
+        },
+        {
+            "name": "classivo/transport",
+            "version": "dev-main",
+            "dist": {
+                "type": "path",
+                "url": "../packages/transport",
+                "reference": "bb70cf67604d3b862d300d2a025f64651911a231"
+            },
+            "require": {
+                "classivo/core": "*@dev",
+                "filament/filament": "^4.0",
+                "illuminate/database": "^12.0",
+                "illuminate/support": "^12.0",
+                "php": "^8.2"
+            },
+            "require-dev": {
+                "classivo/students": "*@dev",
+                "orchestra/testbench": "^10.0",
+                "phpunit/phpunit": "^11.5",
+                "spatie/laravel-permission": "^6.0"
+            },
+            "suggest": {
+                "classivo/students": "Provides Classivo\\Students\\Models\\Student, required for assigning transport to students.",
+                "spatie/laravel-permission": "Grants the transport.* permissions to roles (see TransportPermissionSeeder)."
+            },
+            "type": "library",
+            "extra": {
+                "laravel": {
+                    "providers": [
+                        "Classivo\\Transport\\TransportServiceProvider"
+                    ]
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Classivo\\Transport\\": "src/",
+                    "Classivo\\Transport\\Database\\Seeders\\": "database/seeders/"
+                }
+            },
+            "autoload-dev": {
+                "psr-4": {
+                    "Classivo\\Transport\\Tests\\": "tests/"
+                }
+            },
+            "scripts": {
+                "test": [
+                    "phpunit"
+                ]
+            },
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Classivo Team",
+                    "email": "info@classivoerp.com"
+                }
+            ],
+            "description": "Classivo ERP transport: routes, stoppages, vehicles, drivers and student transport assignment, with a fare contract and events for the fees package.",
+            "keywords": [
+                "erp",
+                "filament",
+                "laravel",
+                "school",
+                "transport"
             ],
             "transport-options": {
                 "symlink": true,
