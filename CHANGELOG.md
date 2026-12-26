@@ -2,6 +2,11 @@
 
 All notable changes to Classivo ERP are listed here.
 
+## v1.5.0 - 2026-12-26
+
+- Enquiries, visitors, gate passes, postal, events and online admission
+- Package: `classivo/front-office`
+
 ## v1.4.0 - 2026-12-25
 
 - Routes, vehicles, stops, student transport and live bus tracking

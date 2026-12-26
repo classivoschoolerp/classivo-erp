@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "65df1af0319536a4f5a1e45abdab40b0",
+    "content-hash": "bafc56207baedf5d6c0339ed1408cc3d",
     "packages": [
         {
             "name": "anourvalar/eloquent-serialize",
@@ -863,6 +863,81 @@
                 "erp",
                 "fees",
                 "filament",
+                "laravel",
+                "school"
+            ],
+            "transport-options": {
+                "symlink": true,
+                "relative": true
+            }
+        },
+        {
+            "name": "classivo/front-office",
+            "version": "dev-main",
+            "dist": {
+                "type": "path",
+                "url": "../packages/front-office",
+                "reference": "23b3ef9a913a9ed91b4adff7058fae5895e1bb50"
+            },
+            "require": {
+                "barryvdh/laravel-dompdf": "^3.1",
+                "classivo/core": "*",
+                "classivo/pdf": "*@dev",
+                "classivo/students": "*",
+                "filament/filament": "^4.0",
+                "illuminate/database": "^12.0",
+                "illuminate/support": "^12.0",
+                "php": "^8.2"
+            },
+            "require-dev": {
+                "orchestra/testbench": "^10.0",
+                "phpunit/phpunit": "^11.0",
+                "spatie/laravel-permission": "^6.0"
+            },
+            "suggest": {
+                "classivo/hr": "Provides the Staff model enquiries can be assigned to.",
+                "classivo/student-life": "Provides the alumni model for invitee bulk-add (config alumni_model).",
+                "spatie/laravel-permission": "Grant the front_office.* permissions to roles (see FrontOfficePermissionSeeder)."
+            },
+            "type": "library",
+            "extra": {
+                "laravel": {
+                    "providers": [
+                        "Classivo\\FrontOffice\\FrontOfficeServiceProvider"
+                    ]
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Classivo\\FrontOffice\\": "src/",
+                    "Classivo\\FrontOffice\\Database\\Seeders\\": "database/seeders/"
+                }
+            },
+            "autoload-dev": {
+                "psr-4": {
+                    "Classivo\\FrontOffice\\Tests\\": "tests/"
+                }
+            },
+            "scripts": {
+                "test": [
+                    "phpunit"
+                ]
+            },
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Classivo Team",
+                    "email": "info@classivoerp.com"
+                }
+            ],
+            "description": "Classivo ERP front office module: admission enquiries, visitors, gate passes, call and postal logs, invitees, online admission and the website contact inbox.",
+            "keywords": [
+                "admission",
+                "erp",
+                "filament",
+                "front-office",
                 "laravel",
                 "school"
             ],

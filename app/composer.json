@@ -25,6 +25,7 @@
         "classivo/timetable": "*",
         "classivo/hr": "*",
         "classivo/library": "*",
+        "classivo/front-office": "*",
         "classivo/pdf": "*",
         "classivo/fees": "*",
         "classivo/demo-guard": "*"
@@ -172,6 +173,13 @@
         {
             "type": "path",
             "url": "../packages/library",
+            "options": {
+                "symlink": true
+            }
+        },
+        {
+            "type": "path",
+            "url": "../packages/front-office",
             "options": {
                 "symlink": true
             }

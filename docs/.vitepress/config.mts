@@ -4,6 +4,7 @@ const pkgs = [
   'core',
   'exams',
   'fees',
+  'front-office',
   'grading',
   'hr',
   'library',

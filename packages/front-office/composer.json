@@ -1,0 +1,86 @@
+{
+    "name": "classivo/front-office",
+    "description": "Classivo ERP front office module: admission enquiries, visitors, gate passes, call and postal logs, invitees, online admission and the website contact inbox.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "laravel",
+        "filament",
+        "school",
+        "erp",
+        "front-office",
+        "admission"
+    ],
+    "authors": [
+        {
+            "name": "Classivo Team",
+            "email": "info@classivoerp.com"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "classivo/core": "*",
+        "illuminate/support": "^12.0",
+        "illuminate/database": "^12.0",
+        "filament/filament": "^4.0",
+        "classivo/pdf": "*@dev",
+        "barryvdh/laravel-dompdf": "^3.1",
+        "classivo/students": "*"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^10.0",
+        "spatie/laravel-permission": "^6.0",
+        "phpunit/phpunit": "^11.0"
+    },
+    "suggest": {
+        "spatie/laravel-permission": "Grant the front_office.* permissions to roles (see FrontOfficePermissionSeeder).",
+        "classivo/student-life": "Provides the alumni model for invitee bulk-add (config alumni_model).",
+        "classivo/hr": "Provides the Staff model enquiries can be assigned to."
+    },
+    "autoload": {
+        "psr-4": {
+            "Classivo\\FrontOffice\\": "src/",
+            "Classivo\\FrontOffice\\Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Classivo\\FrontOffice\\Tests\\": "tests/"
+        }
+    },
+    "repositories": [
+        {
+            "type": "path",
+            "url": "../pdf",
+            "options": {
+                "symlink": true
+            }
+        },
+        {
+            "type": "path",
+            "url": "../core",
+            "options": {
+                "symlink": true
+            }
+        },
+        {
+            "type": "path",
+            "url": "../students",
+            "options": {
+                "symlink": true
+            }
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Classivo\\FrontOffice\\FrontOfficeServiceProvider"
+            ]
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}

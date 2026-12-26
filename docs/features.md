@@ -3,6 +3,7 @@
 What Classivo ERP can do, grouped the way a school runs. Each line links to the package page. Packages marked "in progress" are not finished yet.
 
 ## Admissions and front office
+- Admission enquiries, visitors, gate passes, call and postal logs, invitees, online admission and the website contact inbox: [front-office](/packages/front-office)
 - Student admission, guardians, categories and documents: [students](/packages/students)
 
 ## Students
