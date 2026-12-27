@@ -26,6 +26,7 @@
         "classivo/hr": "*",
         "classivo/library": "*",
         "classivo/front-office": "*",
+        "classivo/hostel": "*",
         "classivo/pdf": "*",
         "classivo/fees": "*",
         "classivo/demo-guard": "*"
@@ -180,6 +181,13 @@
         {
             "type": "path",
             "url": "../packages/front-office",
+            "options": {
+                "symlink": true
+            }
+        },
+        {
+            "type": "path",
+            "url": "../packages/hostel",
             "options": {
                 "symlink": true
             }

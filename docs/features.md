@@ -28,6 +28,9 @@ What Classivo ERP can do, grouped the way a school runs. Each line links to the 
 ## Transport
 - Routes, stoppages, vehicles, drivers, student assignment: [transport](/packages/transport)
 
+## Hostel
+- Hostels, room types, rooms, bed allocation: [hostel](/packages/hostel)
+
 ## Library
 - Books, members, issue and return, reservations, fine rules, eBooks: [library](/packages/library)
 

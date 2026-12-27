@@ -2,6 +2,11 @@
 
 All notable changes to Classivo ERP are listed here.
 
+## v1.6.0 - 2026-12-27
+
+- Hostels, rooms and allocations
+- Package: `classivo/hostel`
+
 ## v1.5.0 - 2026-12-26
 
 - Enquiries, visitors, gate passes, postal, events and online admission

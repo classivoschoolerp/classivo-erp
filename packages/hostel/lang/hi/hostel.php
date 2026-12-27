@@ -1,0 +1,70 @@
+<?php
+
+return [
+    'nav_group' => 'छात्रावास',
+    'nav' => [
+        'occupancy' => 'अधिभोग रिपोर्ट',
+        'hostels' => 'छात्रावास',
+        'room_types' => 'कमरों के प्रकार',
+        'rooms' => 'छात्रावास के कमरे',
+        'allocations' => 'आवंटन',
+    ],
+    'models' => [
+        'hostels' => 'छात्रावास',
+        'room_types' => 'कमरे का प्रकार',
+        'rooms' => 'छात्रावास का कमरा',
+        'allocations' => 'आवंटन',
+    ],
+    'fields' => [
+        'active' => 'सक्रिय',
+        'address' => 'पता',
+        'available_beds' => 'उपलब्ध बिस्तर',
+        'bed_no' => 'बिस्तर संख्या',
+        'capacity' => 'बिस्तर',
+        'cost' => 'प्रति बिस्तर शुल्क',
+        'cost_per_bed' => 'प्रति बिस्तर शुल्क',
+        'description' => 'विवरण',
+        'fee' => 'शुल्क',
+        'floor' => 'मंज़िल',
+        'from_date' => 'से',
+        'hostel_id' => 'छात्रावास',
+        'image' => 'चित्र',
+        'intake_capacity' => 'प्रवेश क्षमता',
+        'name' => 'नाम',
+        'occupied_beds' => 'भरे हुए',
+        'room_id' => 'कमरा',
+        'room_no' => 'कमरा संख्या',
+        'room_type_id' => 'कमरे का प्रकार',
+        'rooms' => 'कमरे',
+        'status' => 'स्थिति',
+        'student_id' => 'विद्यार्थी',
+        'to_date' => 'तक',
+        'total_beds' => 'कुल बिस्तर',
+        'type' => 'प्रकार',
+        'warden_contact' => 'वार्डन का संपर्क',
+        'warden_name' => 'वार्डन',
+    ],
+    'helpers' => [
+        'fee' => 'खाली छोड़ने पर कमरे का प्रति बिस्तर शुल्क, अन्यथा कमरे के प्रकार का शुल्क लगेगा।',
+    ],
+    'free_beds' => ':count खाली',
+    'actions' => [
+        'allocate' => 'विद्यार्थी को आवंटित करें',
+        'vacate' => 'खाली करें',
+    ],
+    'notifications' => [
+        'allocated' => 'विद्यार्थी को आवंटित किया गया',
+        'vacated' => 'आवंटन समाप्त हुआ',
+    ],
+    'errors' => [
+        'room_full' => 'कमरा :room भरा हुआ है (:capacity बिस्तर भरे हैं)।',
+    ],
+    'options' => [
+        'hostel_type' => ['boys' => 'लड़के', 'girls' => 'लड़कियाँ', 'combined' => 'मिश्रित', 'staff' => 'स्टाफ'],
+        'allocation_status' => ['active' => 'सक्रिय', 'vacated' => 'खाली किया'],
+    ],
+    'report' => [
+        'by_hostel' => 'छात्रावास के अनुसार अधिभोग', 'room_vacancy' => 'कमरों की रिक्ति', 'occupancy' => 'अधिभोग', 'all_hostels' => 'सभी छात्रावास',
+        'totals' => ':total बिस्तर, :occupied भरे, :available खाली', 'empty' => 'अभी दिखाने के लिए कुछ नहीं है।',
+    ],
+];

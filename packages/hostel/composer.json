@@ -1,0 +1,74 @@
+{
+    "name": "classivo/hostel",
+    "description": "Classivo ERP hostel module: hostels, room types, rooms and student bed allocation with capacity checks and a fee event.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "laravel",
+        "filament",
+        "school",
+        "erp",
+        "hostel"
+    ],
+    "authors": [
+        {
+            "name": "Classivo Team",
+            "email": "info@classivoerp.com"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "classivo/core": "*",
+        "illuminate/support": "^12.0",
+        "illuminate/database": "^12.0",
+        "filament/filament": "^4.0",
+        "classivo/students": "*"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^10.0",
+        "spatie/laravel-permission": "^6.0",
+        "phpunit/phpunit": "^11.0"
+    },
+    "suggest": {
+        "spatie/laravel-permission": "Grant the hostel.* permissions to roles (see HostelPermissionSeeder)."
+    },
+    "autoload": {
+        "psr-4": {
+            "Classivo\\Hostel\\": "src/",
+            "Classivo\\Hostel\\Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Classivo\\Hostel\\Tests\\": "tests/"
+        }
+    },
+    "repositories": [
+        {
+            "type": "path",
+            "url": "../core",
+            "options": {
+                "symlink": true
+            }
+        },
+        {
+            "type": "path",
+            "url": "../students",
+            "options": {
+                "symlink": true
+            }
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Classivo\\Hostel\\HostelServiceProvider"
+            ]
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}

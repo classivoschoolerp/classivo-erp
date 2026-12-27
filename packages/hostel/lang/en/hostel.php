@@ -1,0 +1,70 @@
+<?php
+
+return [
+    'nav_group' => 'Hostel',
+    'nav' => [
+        'occupancy' => 'Occupancy Report',
+        'hostels' => 'Hostels',
+        'room_types' => 'Room Types',
+        'rooms' => 'Hostel Rooms',
+        'allocations' => 'Allocations',
+    ],
+    'models' => [
+        'hostels' => 'Hostel',
+        'room_types' => 'Room Type',
+        'rooms' => 'Hostel Room',
+        'allocations' => 'Allocation',
+    ],
+    'fields' => [
+        'active' => 'Active',
+        'address' => 'Address',
+        'available_beds' => 'Available beds',
+        'bed_no' => 'Bed no',
+        'capacity' => 'Beds',
+        'cost' => 'Cost per bed',
+        'cost_per_bed' => 'Cost per bed',
+        'description' => 'Description',
+        'fee' => 'Fee',
+        'floor' => 'Floor',
+        'from_date' => 'From',
+        'hostel_id' => 'Hostel',
+        'image' => 'Image',
+        'intake_capacity' => 'Intake capacity',
+        'name' => 'Name',
+        'occupied_beds' => 'Occupied',
+        'room_id' => 'Room',
+        'room_no' => 'Room no',
+        'room_type_id' => 'Room type',
+        'rooms' => 'Rooms',
+        'status' => 'Status',
+        'student_id' => 'Student',
+        'to_date' => 'To',
+        'total_beds' => 'Total beds',
+        'type' => 'Type',
+        'warden_contact' => 'Warden contact',
+        'warden_name' => 'Warden',
+    ],
+    'helpers' => [
+        'fee' => 'Leave empty to use the room cost per bed, else the room type cost.',
+    ],
+    'free_beds' => ':count free',
+    'actions' => [
+        'allocate' => 'Allocate student',
+        'vacate' => 'Vacate',
+    ],
+    'notifications' => [
+        'allocated' => 'Student allocated',
+        'vacated' => 'Allocation ended',
+    ],
+    'errors' => [
+        'room_full' => 'Room :room is full (:capacity bed(s) occupied).',
+    ],
+    'options' => [
+        'hostel_type' => ['boys' => 'Boys', 'girls' => 'Girls', 'combined' => 'Combined', 'staff' => 'Staff'],
+        'allocation_status' => ['active' => 'Active', 'vacated' => 'Vacated'],
+    ],
+    'report' => [
+        'by_hostel' => 'Occupancy by hostel', 'room_vacancy' => 'Room vacancy', 'occupancy' => 'Occupancy', 'all_hostels' => 'All hostels',
+        'totals' => ':total beds, :occupied occupied, :available free', 'empty' => 'Nothing to show yet.',
+    ],
+];

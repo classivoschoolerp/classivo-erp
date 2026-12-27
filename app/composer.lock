@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "bafc56207baedf5d6c0339ed1408cc3d",
+    "content-hash": "e70b9aca3e671bccd1970382ff786f3e",
     "packages": [
         {
             "name": "anourvalar/eloquent-serialize",
@@ -999,6 +999,76 @@
                 "grading",
                 "icse",
                 "report-card",
+                "school"
+            ],
+            "transport-options": {
+                "symlink": true,
+                "relative": true
+            }
+        },
+        {
+            "name": "classivo/hostel",
+            "version": "dev-main",
+            "dist": {
+                "type": "path",
+                "url": "../packages/hostel",
+                "reference": "69423cd7cbc1552db6d228e44845a5e4f7c8afba"
+            },
+            "require": {
+                "classivo/core": "*",
+                "classivo/students": "*",
+                "filament/filament": "^4.0",
+                "illuminate/database": "^12.0",
+                "illuminate/support": "^12.0",
+                "php": "^8.2"
+            },
+            "require-dev": {
+                "orchestra/testbench": "^10.0",
+                "phpunit/phpunit": "^11.0",
+                "spatie/laravel-permission": "^6.0"
+            },
+            "suggest": {
+                "spatie/laravel-permission": "Grant the hostel.* permissions to roles (see HostelPermissionSeeder)."
+            },
+            "type": "library",
+            "extra": {
+                "laravel": {
+                    "providers": [
+                        "Classivo\\Hostel\\HostelServiceProvider"
+                    ]
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Classivo\\Hostel\\": "src/",
+                    "Classivo\\Hostel\\Database\\Seeders\\": "database/seeders/"
+                }
+            },
+            "autoload-dev": {
+                "psr-4": {
+                    "Classivo\\Hostel\\Tests\\": "tests/"
+                }
+            },
+            "scripts": {
+                "test": [
+                    "phpunit"
+                ]
+            },
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Classivo Team",
+                    "email": "info@classivoerp.com"
+                }
+            ],
+            "description": "Classivo ERP hostel module: hostels, room types, rooms and student bed allocation with capacity checks and a fee event.",
+            "keywords": [
+                "erp",
+                "filament",
+                "hostel",
+                "laravel",
                 "school"
             ],
             "transport-options": {

@@ -6,6 +6,7 @@ const pkgs = [
   'fees',
   'front-office',
   'grading',
+  'hostel',
   'hr',
   'library',
   'report-cards',
