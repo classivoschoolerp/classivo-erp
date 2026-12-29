@@ -1,0 +1,85 @@
+{
+    "name": "classivo/online-exams",
+    "description": "Classivo ERP online exams: question bank, computer-based tests, timed attempts, auto-grading, manual grading of descriptive answers, ranking and results.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "laravel",
+        "filament",
+        "school",
+        "online-exam",
+        "cbt",
+        "quiz",
+        "erp"
+    ],
+    "authors": [
+        {
+            "name": "Classivo Team",
+            "email": "info@classivoerp.com"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "classivo/core": "*",
+        "classivo/students": "*",
+        "filament/filament": "^4.0",
+        "classivo/pdf": "*@dev",
+        "barryvdh/laravel-dompdf": "^3.0",
+        "illuminate/support": "^12.0",
+        "illuminate/database": "^12.0"
+    },
+    "require-dev": {
+        "spatie/laravel-permission": "^6.0|^7.0",
+        "orchestra/testbench": "^10.0",
+        "phpunit/phpunit": "^11.0"
+    },
+    "repositories": [
+        {
+            "type": "path",
+            "url": "../pdf",
+            "options": {
+                "symlink": true
+            }
+        },
+        {
+            "type": "path",
+            "url": "../core",
+            "options": {
+                "symlink": true
+            }
+        },
+        {
+            "type": "path",
+            "url": "../students",
+            "options": {
+                "symlink": true
+            }
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "Classivo\\OnlineExams\\": "src/",
+            "Classivo\\OnlineExams\\Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Classivo\\OnlineExams\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Classivo\\OnlineExams\\OnlineExamsServiceProvider"
+            ]
+        }
+    },
+    "scripts": {
+        "test": "vendor/bin/phpunit"
+    },
+    "suggest": {
+        "spatie/laravel-permission": "Provides the online_exam.* permissions checked by default (deny by default without it)"
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}

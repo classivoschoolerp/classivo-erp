@@ -16,6 +16,7 @@ What Classivo ERP can do, grouped the way a school runs. Each line links to the 
 
 ## Exams and results
 - Exam groups, schedules, marks entry, results, ranking, publishing: [exams](/packages/exams)
+- Question bank, computer-based tests, auto and manual grading: [online-exams](/packages/online-exams)
 - Grading schemes (CBSE, ICSE/ISC, state boards): [grading](/packages/grading)
 - Report cards, marksheets, certificates, ID cards, transfer certificates as PDF: [report-cards](/packages/report-cards)
 

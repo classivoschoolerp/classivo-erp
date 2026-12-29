@@ -2,6 +2,11 @@
 
 All notable changes to Classivo ERP are listed here.
 
+## v1.7.0 - 2026-12-29
+
+- Question bank, timed online exams and auto-grading
+- Package: `classivo/online-exams`
+
 ## v1.6.0 - 2026-12-27
 
 - Hostels, rooms and allocations

@@ -25,6 +25,7 @@
         "classivo/timetable": "*",
         "classivo/hr": "*",
         "classivo/library": "*",
+        "classivo/online-exams": "*",
         "classivo/front-office": "*",
         "classivo/hostel": "*",
         "classivo/pdf": "*",
@@ -174,6 +175,13 @@
         {
             "type": "path",
             "url": "../packages/library",
+            "options": {
+                "symlink": true
+            }
+        },
+        {
+            "type": "path",
+            "url": "../packages/online-exams",
             "options": {
                 "symlink": true
             }

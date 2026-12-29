@@ -9,6 +9,7 @@ const pkgs = [
   'hostel',
   'hr',
   'library',
+  'online-exams',
   'report-cards',
   'students',
   'timetable',

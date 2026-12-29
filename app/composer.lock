@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "e70b9aca3e671bccd1970382ff786f3e",
+    "content-hash": "ee70ce809f660206089e302616e55c9a",
     "packages": [
         {
             "name": "anourvalar/eloquent-serialize",
@@ -1218,6 +1218,80 @@
                 "filament",
                 "laravel",
                 "library",
+                "school"
+            ],
+            "transport-options": {
+                "symlink": true,
+                "relative": true
+            }
+        },
+        {
+            "name": "classivo/online-exams",
+            "version": "dev-main",
+            "dist": {
+                "type": "path",
+                "url": "../packages/online-exams",
+                "reference": "5d81a938eb5820cc47f3bf1a5914c3df91a7e58c"
+            },
+            "require": {
+                "barryvdh/laravel-dompdf": "^3.0",
+                "classivo/core": "*",
+                "classivo/pdf": "*@dev",
+                "classivo/students": "*",
+                "filament/filament": "^4.0",
+                "illuminate/database": "^12.0",
+                "illuminate/support": "^12.0",
+                "php": "^8.2"
+            },
+            "require-dev": {
+                "orchestra/testbench": "^10.0",
+                "phpunit/phpunit": "^11.0",
+                "spatie/laravel-permission": "^6.0|^7.0"
+            },
+            "suggest": {
+                "spatie/laravel-permission": "Provides the online_exam.* permissions checked by default (deny by default without it)"
+            },
+            "type": "library",
+            "extra": {
+                "laravel": {
+                    "providers": [
+                        "Classivo\\OnlineExams\\OnlineExamsServiceProvider"
+                    ]
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Classivo\\OnlineExams\\": "src/",
+                    "Classivo\\OnlineExams\\Database\\Seeders\\": "database/seeders/"
+                }
+            },
+            "autoload-dev": {
+                "psr-4": {
+                    "Classivo\\OnlineExams\\Tests\\": "tests/"
+                }
+            },
+            "scripts": {
+                "test": [
+                    "vendor/bin/phpunit"
+                ]
+            },
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Classivo Team",
+                    "email": "info@classivoerp.com"
+                }
+            ],
+            "description": "Classivo ERP online exams: question bank, computer-based tests, timed attempts, auto-grading, manual grading of descriptive answers, ranking and results.",
+            "keywords": [
+                "cbt",
+                "erp",
+                "filament",
+                "laravel",
+                "online-exam",
+                "quiz",
                 "school"
             ],
             "transport-options": {
