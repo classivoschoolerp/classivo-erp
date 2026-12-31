@@ -30,6 +30,7 @@
         "classivo/hostel": "*",
         "classivo/pdf": "*",
         "classivo/fees": "*",
+        "classivo/communication": "*",
         "classivo/demo-guard": "*"
     },
     "require-dev": {
@@ -210,6 +211,13 @@
         {
             "type": "path",
             "url": "../packages/fees",
+            "options": {
+                "symlink": true
+            }
+        },
+        {
+            "type": "path",
+            "url": "../packages/communication",
             "options": {
                 "symlink": true
             }

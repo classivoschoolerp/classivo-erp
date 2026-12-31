@@ -29,11 +29,12 @@ A complete school management kit built with Laravel and Filament, as MIT-license
 | `packages/front-office` | `classivo/front-office` | Classivo ERP front office module: admission enquiries, visitors, gate passes, call and postal logs, invitees, online admission and the website contact inbox. |
 | `packages/hostel` | `classivo/hostel` | Classivo ERP hostel module: hostels, room types, rooms and student bed allocation with capacity checks and a fee event. |
 | `packages/online-exams` | `classivo/online-exams` | Classivo ERP online exams: question bank, computer-based tests, timed attempts, auto-grading, manual grading of descriptive answers, ranking and results. |
+| `packages/communication` | `classivo/communication` | Classivo ERP communication module: notices, events, messaging, email/SMS/WhatsApp, diary, homework, feedback, complaints, parent-teacher meetings and work allocation. |
 | `app` | `classivo/demo` | A Laravel 12 + Filament 4 demo app that uses the packages through Composer path repositories, with a demo seeder and English + Hindi UI. |
 
 ### Coming soon
 
-More modules are released in stages over the coming weeks: communication, payments, finance, student-life, lms, skill-programs, academics-extras, inventory, cms, udise, platform, security, documents, reports.
+More modules are released in stages over the coming weeks: payments, finance, student-life, lms, skill-programs, academics-extras, inventory, cms, udise, platform, security, documents, reports.
 
 ## Quick start with Docker
 

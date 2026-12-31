@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "ee70ce809f660206089e302616e55c9a",
+    "content-hash": "cd6b3c2f97093e2c2cfb4ec4e3cc2917",
     "packages": [
         {
             "name": "anourvalar/eloquent-serialize",
@@ -593,6 +593,83 @@
                 }
             ],
             "time": "2026-03-20T21:10:52+00:00"
+        },
+        {
+            "name": "classivo/communication",
+            "version": "dev-main",
+            "dist": {
+                "type": "path",
+                "url": "../packages/communication",
+                "reference": "c81aaa87af171d5739d8c93681955f3c611bb374"
+            },
+            "require": {
+                "classivo/core": "*",
+                "filament/filament": "^4.0",
+                "illuminate/database": "^12.0",
+                "illuminate/support": "^12.0",
+                "php": "^8.2"
+            },
+            "require-dev": {
+                "classivo/hr": "*@dev",
+                "classivo/students": "*@dev",
+                "classivo/timetable": "*@dev",
+                "orchestra/testbench": "^10.0",
+                "phpunit/phpunit": "^11.0",
+                "spatie/laravel-medialibrary": "^11.23",
+                "spatie/laravel-permission": "^6.0"
+            },
+            "suggest": {
+                "classivo/hr": "Provides the Staff model (required at runtime).",
+                "classivo/students": "Provides the Student and Guardian models (required at runtime).",
+                "spatie/laravel-permission": "Grant the communication.*, diary.*, homework.*, feedback.*, complaints.*, ptm.* and tasks.* permissions to roles (see CommunicationPermissionSeeder)."
+            },
+            "type": "library",
+            "extra": {
+                "laravel": {
+                    "providers": [
+                        "Classivo\\Communication\\CommunicationServiceProvider"
+                    ]
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Classivo\\Communication\\": "src/",
+                    "Classivo\\Communication\\Database\\Seeders\\": "database/seeders/"
+                }
+            },
+            "autoload-dev": {
+                "psr-4": {
+                    "Classivo\\Communication\\Tests\\": "tests/"
+                }
+            },
+            "scripts": {
+                "test": [
+                    "phpunit"
+                ]
+            },
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Classivo Team",
+                    "email": "info@classivoerp.com"
+                }
+            ],
+            "description": "Classivo ERP communication module: notices, events, messaging, email/SMS/WhatsApp, diary, homework, feedback, complaints, parent-teacher meetings and work allocation.",
+            "keywords": [
+                "communication",
+                "erp",
+                "filament",
+                "homework",
+                "laravel",
+                "notices",
+                "school"
+            ],
+            "transport-options": {
+                "symlink": true,
+                "relative": true
+            }
         },
         {
             "name": "classivo/core",

@@ -35,5 +35,8 @@ What Classivo ERP can do, grouped the way a school runs. Each line links to the 
 ## Library
 - Books, members, issue and return, reservations, fine rules, eBooks: [library](/packages/library)
 
+## Communication
+- Notices, events, messaging, email/SMS/WhatsApp, diary, homework, feedback, complaints, parent-teacher meetings, work allocation (in progress): [communication](/packages/communication)
+
 ## Not in this repository
 Mobile apps, push notifications and the multi-school hosted layer. See the [overview](/).

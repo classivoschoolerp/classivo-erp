@@ -2,6 +2,11 @@
 
 All notable changes to Classivo ERP are listed here.
 
+## v1.8.0 - 2026-12-31
+
+- Notices, messages, diary, homework, feedback, complaints, PTMs and tasks
+- Package: `classivo/communication`
+
 ## v1.7.0 - 2026-12-29
 
 - Question bank, timed online exams and auto-grading

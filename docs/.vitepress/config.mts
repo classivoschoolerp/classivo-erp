@@ -1,6 +1,7 @@
 import { defineConfig } from 'vitepress'
 
 const pkgs = [
+  'communication',
   'core',
   'exams',
   'fees',
